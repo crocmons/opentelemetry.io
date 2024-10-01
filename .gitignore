@@ -22,10 +22,10 @@ assets/jsconfig.json
 *.iml
 
 # VS Code
-/.vscode/**
 
 # Webstorm
 /.idea/**
 
 .dart_tool
 pubspec.lock
+config.bat
